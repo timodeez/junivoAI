@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JuniVo AI | Elite Digital Front Desk</title>
+    <meta
+      name="description"
+      content="JuniVo AI is the elite digital front desk for service-based businesses, handling inbound calls, outbound qualification, and appointment booking 24/7."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container topbar__inner">
+        <a href="#hero" class="brand" aria-label="JuniVo AI Home">
+          <span class="brand__dot"></span>
+          <span>JuniVo AI</span>
+        </a>
+        <nav class="topbar__nav">
+          <a href="#revenue-calculator">Calculator</a>
+          <a href="#core-pillars">Solutions</a>
+          <a href="#voice-gallery">Voice Gallery</a>
+          <a href="#book-call">Book Demo</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="hero" class="hero section">
+        <video class="hero__video" autoplay muted loop playsinline>
+          <source src="https://samplelib.com/lib/preview/mp4/sample-5s.mp4" type="video/mp4" />
+        </video>
+        <div class="hero__overlay"></div>
+        <div class="container hero__content glass">
+          <p class="eyebrow">Clinical Premium Voice Intelligence</p>
+          <h1>Never miss a call, a sale, or a lead. Work while you sleep.</h1>
+          <p class="hero__subhead">
+            JuniVo AI is the elite digital front desk for service-based businesses. We handle your
+            inbound calls, qualify your outbound leads, and book your appointments 24/7.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#book-call">Book a Strategy Call</a>
+            <a class="btn btn--secondary" href="#voice-gallery">Listen to the Voice</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="revenue-calculator" class="section">
+        <div class="container">
+          <div class="section__heading">
+            <p class="eyebrow">Revenue Leak Calculator</p>
+            <h2>See what voicemail is costing your business.</h2>
+          </div>
+          <div class="calculator glass">
+            <div class="calculator__controls">
+              <div class="field">
+                <label for="clientValue">
+                  Average Value of One Client/Patient
+                  <span id="clientValueLabel">$2,500</span>
+                </label>
+                <input
+                  type="range"
+                  id="clientValue"
+                  min="500"
+                  max="10000"
+                  step="100"
+                  value="2500"
+                />
+              </div>
+              <div class="field">
+                <label for="missedCalls">
+                  Estimated Missed Calls per Week
+                  <span id="missedCallsLabel">8</span>
+                </label>
+                <input
+                  type="range"
+                  id="missedCalls"
+                  min="1"
+                  max="50"
+                  step="1"
+                  value="8"
+                />
+              </div>
+            </div>
+            <div class="calculator__result">
+              <p>You are losing</p>
+              <p class="result__value" id="revenueResult">$1,040,000</p>
+              <p>in annual revenue to voicemail. JuniVo recovers it.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="core-pillars" class="section">
+        <div class="container">
+          <div class="section__heading">
+            <p class="eyebrow">Three Core Pillars</p>
+            <h2>A complete AI growth stack for high-trust practices.</h2>
+          </div>
+          <div class="pillars-grid">
+            <article class="pillar-card glass">
+              <h3>The AI Receptionist (Inbound)</h3>
+              <h4>The Front Desk That Never Sleeps.</h4>
+              <p>
+                Handles complex scheduling, answers medical FAQs, and syncs directly with your
+                calendar.
+              </p>
+              <div class="mock mock--transcript">
+                <p><span>Patient:</span> I need Botox at 4pm tomorrow.</p>
+                <p><span>AI:</span> I have that open. You're all set!</p>
+              </div>
+            </article>
+
+            <article class="pillar-card glass">
+              <h3>The AI Sales Director (Outbound)</h3>
+              <h4>Speed-to-Lead, Automated.</h4>
+              <p>
+                Instantly calls web leads back in under 30 seconds. Qualifies high-intent
+                prospects and transfers them to your closers.
+              </p>
+              <div class="mock mock--speed">
+                <div class="badge badge--fast">30-Second Response Time</div>
+                <div class="vs">VS</div>
+                <div class="badge badge--slow">4-Hour Industry Average</div>
+              </div>
+            </article>
+
+            <article class="pillar-card glass">
+              <h3>The AI Web Chatbot (Capture)</h3>
+              <h4>Capture Intent 24/7.</h4>
+              <p>
+                A sophisticated web widget that pre-qualifies leads and gathers contact info so
+                your database grows while you're off the clock.
+              </p>
+              <div class="mock mock--chat">
+                <p class="chat-msg">Hi, I'm interested in veneers this month.</p>
+                <p class="chat-msg chat-msg--ai">Great. I can reserve a consult now.</p>
+                <p class="verified">Lead Verified</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="voice-gallery" class="section">
+        <div class="container">
+          <div class="section__heading">
+            <p class="eyebrow">Voice Gallery</p>
+            <h2>Listen to polished AI voices by vertical.</h2>
+          </div>
+          <div class="voice-grid">
+            <article class="audio-card glass" data-audio-card>
+              <p class="audio-card__title">Demo 1: "Elena"</p>
+              <p class="audio-card__meta">MedSpa &amp; Aesthetics (Polished/Warm)</p>
+              <div class="waveform" aria-hidden="true">
+                <span></span><span></span><span></span><span></span><span></span><span></span>
+                <span></span><span></span><span></span><span></span><span></span><span></span>
+              </div>
+              <button class="audio-toggle btn btn--secondary" type="button">Play Demo</button>
+              <audio preload="none" src="https://samplelib.com/lib/preview/mp3/sample-3s.mp3"></audio>
+            </article>
+
+            <article class="audio-card glass" data-audio-card>
+              <p class="audio-card__title">Demo 2: "Marcus"</p>
+              <p class="audio-card__meta">Law &amp; Real Estate (Professional/Authoritative)</p>
+              <div class="waveform" aria-hidden="true">
+                <span></span><span></span><span></span><span></span><span></span><span></span>
+                <span></span><span></span><span></span><span></span><span></span><span></span>
+              </div>
+              <button class="audio-toggle btn btn--secondary" type="button">Play Demo</button>
+              <audio preload="none" src="https://samplelib.com/lib/preview/mp3/sample-3s.mp3"></audio>
+            </article>
+
+            <article class="audio-card glass" data-audio-card>
+              <p class="audio-card__title">Demo 3: "Chloe"</p>
+              <p class="audio-card__meta">Dental &amp; Health Clinics (Friendly/Efficient)</p>
+              <div class="waveform" aria-hidden="true">
+                <span></span><span></span><span></span><span></span><span></span><span></span>
+                <span></span><span></span><span></span><span></span><span></span><span></span>
+              </div>
+              <button class="audio-toggle btn btn--secondary" type="button">Play Demo</button>
+              <audio preload="none" src="https://samplelib.com/lib/preview/mp3/sample-3s.mp3"></audio>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="command-center" class="section">
+        <div class="container command-center">
+          <div class="command-center__copy">
+            <p class="eyebrow">JuniVo Command Center</p>
+            <h2>Total Transparency. Zero Overhead.</h2>
+            <ul>
+              <li>Listen to every call recording.</li>
+              <li>Read full AI-generated transcripts.</li>
+              <li>Track ROI and "Revenue Recovered" in one dashboard.</li>
+            </ul>
+          </div>
+          <div class="dashboard glass" role="img" aria-label="Dashboard preview with growth charts">
+            <div class="dashboard__top">
+              <div class="kpi">
+                <p>Revenue Recovered</p>
+                <strong>$184,920</strong>
+              </div>
+              <div class="kpi">
+                <p>Appointments Booked</p>
+                <strong>412</strong>
+              </div>
+            </div>
+            <div class="dashboard__chart">
+              <span style="--h: 28%"></span>
+              <span style="--h: 45%"></span>
+              <span style="--h: 55%"></span>
+              <span style="--h: 63%"></span>
+              <span style="--h: 71%"></span>
+              <span style="--h: 82%"></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="trust" class="section">
+        <div class="container">
+          <div class="section__heading">
+            <p class="eyebrow">Trust &amp; Integrations</p>
+            <h2>Plugs directly into the tools you already use.</h2>
+          </div>
+          <div class="logo-cloud">
+            <span>Jane App</span>
+            <span>PatientNow</span>
+            <span>ServiceTitan</span>
+            <span>Follow Up Boss</span>
+            <span>GoHighLevel</span>
+            <span>Zillow</span>
+          </div>
+          <p class="compliance">HIPAA-Compliant &amp; Secure Data Encryption</p>
+        </div>
+      </section>
+    </main>
+
+    <footer id="book-call" class="final-cta section">
+      <div class="container final-cta__inner glass">
+        <h2>Stop letting your marketing budget leak into your rival's pocket.</h2>
+        <a class="btn btn--primary" href="mailto:hello@junivo.ai?subject=Schedule%20Your%20Custom%20Demo">Schedule Your Custom Demo</a>
+        <p>Join the elite 1% of practices automating their growth.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
